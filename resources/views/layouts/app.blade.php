@@ -98,6 +98,12 @@
                         </a>
                     </li>
                     <li class="nav-item">
+    <a class="nav-link {{ request()->routeIs('partenaires.*') ? 'active' : '' }}" href="{{ route('partenaires.index') }}">
+        <i class="fas fa-handshake"></i> Partenaires
+    </a>
+</li>
+
+                    <li class="nav-item">
                         <a class="nav-link {{ request()->routeIs('about') ? 'active' : '' }}" href="{{ route('about') }}">
                             <i class="fas fa-info-circle"></i> À propos
                         </a>
@@ -173,7 +179,7 @@
             <div class="row">
                 <div class="col-md-6">
                     <h5><i class="fas fa-book-open"></i> BiblioTech</h5>
-                    <p class="mb-0">Système de gestion de bibliothèque moderne avec Laravel.</p>
+                    <p class="mb-0">Système de gestion de bibliothèque et de partenaires diverses moderne avec Laravel.</p>
                 </div>
                 <div class="col-md-6 text-md-end">
                     <p class="mb-0">

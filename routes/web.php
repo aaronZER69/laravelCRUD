@@ -3,6 +3,7 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AccueilController;
 use App\Http\Controllers\LivreController;
+use App\Http\Controllers\PartenaireController;
 
 /*
 |--------------------------------------------------------------------------
@@ -42,3 +43,5 @@ Route::get('/demo/hello/{nom?}', function ($nom = 'Étudiant') {
 Route::get('/test', function () {
     return '<h1>Test Laravel fonctionne !</h1><p>Si vous voyez ce message, Laravel fonctionne.</p>';
 })->name('test');
+
+Route::resource('partenaires', PartenaireController::class);
